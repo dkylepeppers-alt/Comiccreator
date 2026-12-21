@@ -45,7 +45,7 @@
     "vitest": "^4.0.18"
   },
   "dependencies": {
-    "@capacitor/core": "^8.6.3",
+    "@capacitor/core": "^9.1.0",
     "@capacitor/filesystem": "^8.1.6",
     "@capacitor/share": "^8.0.3",
     "@capawesome-team/capacitor-android-foreground-service": "^8.1.0",
